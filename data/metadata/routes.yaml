@@ -1,0 +1,19 @@
+- slug: yorkshire-three-peaks
+  title: Yorkshire Three Peaks Loop
+  region: yorkshire_dales
+  distance_km: 38
+  ascent_m: 1585
+  difficulty: hard
+  estimated_time_hr: 10
+  iconic_reason: "Classic challenge loop over Pen-y-ghent, Whernside and Ingleborough"
+  start:
+    lat: 54.184
+    lon: -2.365
+  finish:
+    lat: 54.184
+    lon: -2.365
+  pub_search_radius_m: 1000
+  source:
+    name: OpenStreetMap
+    license: ODbL
+    attribution: "Contains OpenStreetMap data © OpenStreetMap contributors"
